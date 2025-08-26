@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women's Collection</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1600&q=80") no-repeat center/cover;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      z-index: 1;
+    }
+
+    /* Collection Section */
+    .collection {
+      padding: 3rem 5%;
+      text-align: center;
+    }
+
+    .collection h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #d63384;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 1rem;
+    }
+
+    .card-body h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #222;
+    }
+
+    .card-body p {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #d63384;
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #b42a6b;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container container-nav">
+    <div class="site-title">
+      <h1>Alpha Collections</h1>
+      <!-- <p class="subtitle">A blog exploring minimalism in life</p> -->
+    </div>
+    <nav>
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="mens.html">Men's Collection</a></li>
+        <li><a href="/womens.html">Womens collection</a></li>
+        <li><a href="addcart .html">cart</a></li>
+        
+        <li><a href="login.html">Login</a></li>
+
+      </ul>
+    </nav>
+  </div>
+  <!-- / .container -->
+</header>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Women's Collection</h1>
+  </section>
+
+  <!-- Collection -->
+  <section class="collection">
+    <h2>Our Latest Styles</h2>
+    <div class="collection-grid">
+      
+      <div class="card">
+        <img src="https://assets.digitalcontent.marksandspencer.app/image/upload/w_550,h_715,q_auto,f_auto,e_sharpen/OD_01_T43_2305K_F4_X_EC_0" alt="Dresses">
+        <div class="card-body">
+          <h3>Elegant Dresses</h3>
+          <p>Chic and classy dresses for every occasion.</p>
+          <a href="addcart .html" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.meesho.com/images/products/380705048/jrtna_512.webp?width=512" alt="Handbags">
+        <div class="card-body">
+          <h3>Designer Handbags</h3>
+          <p>Premium handbags that complete your look.</p>
+          <a href="addcart .html" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn.shopify.com/s/files/1/0681/3892/6372/files/Denim_Co-ord_Set_1024x1024.png?v=1681456450" alt="Shoes">
+        <div class="card-body">
+          <h3>Trendy Footwear</h3>
+          <p>Comfort and fashion combined perfectly.</p>
+          <a href="addcart .html" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjme_BQxSMnZGo4OvHK-T7Jo3amo5qfnOMeQ&s" alt="Accessories">
+        <div class="card-body">
+          <h3>Accessories</h3>
+          <p>Jewelry and accessories for a bold style.</p>
+          <a href="addcart .html" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Women's Collection. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

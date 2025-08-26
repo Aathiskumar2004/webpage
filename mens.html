@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Collection</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f8f8f8;
+      color: #222;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=1600&q=80") no-repeat center/cover;
+      height: 20vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      z-index: 1;
+    }
+
+    /* Collection Section */
+    .collection {
+      padding: 3rem 5%;
+      text-align: center;
+    }
+
+    .collection h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 1rem;
+    }
+
+    .card-body h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-body p {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #222;
+      color: #fff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #444;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container container-nav">
+    <div class="site-title">
+      <h1>Alpha Collections</h1>
+      <!-- <p class="subtitle">A blog exploring minimalism in life</p> -->
+    </div>
+    <nav>
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="mens.html">Men's Collection</a></li>
+        <li><a href="/womens.html">Womens collection</a></li>
+        <li><a href="addcart .html">cart</a></li>
+        <li><a href="login.html">Login</a></li>
+
+      </ul>
+    </nav>
+  </div>
+  <!-- / .container -->
+</header>
+
+
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Men's Collection</h1>
+  </section>
+
+  <!-- Collection -->
+  <section class="collection">
+    <h2>Our Latest Collection</h2>
+    <div class="collection-grid">
+      
+      <div class="card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2022/11/PZ/MJ/ED/41101389/festival-new-collection-heavy-rubby-magic-cotton-full-set-of-kurta-pyjama-with-lowest-prince-indian-gujarat-surat-ethnic-garment-1--500x500.jpeg" alt="Jackets">
+        <div class="card-body">
+          <h3> Men's kurta</h3>
+          <p>new designer beautiful green color men's kurta</p>
+          <a href="addcart .html" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=800&q=80" alt="Shirts">
+        <div class="card-body">
+          <h3>Casual Shirts</h3>
+          <p>Comfortable and trendy shirts.</p>
+          <a href="#" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cottonvillage.in/cdn/shop/products/rueben-leaf-print-shirt-911053_1365x.jpg?v=1681215980" alt="Shoes">
+        <div class="card-body">
+          <h3>Men's Wear</h3>
+          <p>Perfect finish for every outfit.</p>
+          <a href="#" class="btn">Add Cart </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.meesho.com/images/products/461787810/frmkp_512.webp?width=512" alt="Accessories">
+        <div class="card-body">
+          <h3>Accessories</h3>
+          <p>Complete your style with details.</p>
+          <a href="#" class="btn">Add Cart </a>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <img src="https://images.meesho.com/images/products/461787810/frmkp_512.webp?width=512" alt="Accessories">
+        <div class="card-body">
+          <h3>Accessories</h3>
+          <p>Complete your style with details.</p>
+          <a href="#" class="btn">Add Cart </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+    <section class="collection">
+    <!-- <h2>Our Latest Collection</h2> -->
+    <div class="collection-grid">
+      
+      <div class="card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS0MFLlsEa26c7YZtu8ZzGzGU0tdxuHBJdU9CFJnyQ8PkJTv25vR7O_JoYWKwT3jlYkQwYwqEKDItVEVj3t2gLV_1_9eRMdUAedzxhl3VZO" alt="Jackets">
+        <div class="card-body">
+          <h3>Slim Fit Trousers</h3>
+          <p>Peter England Men's Slim Fit Trousers</p>
+          <a href="addcart .html" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcReJH7Hn8_epDgO-JM9nWomr_8At495gTD9XPjaT6bvEZoSGqWG0af2pYdQGB1JQkZ3YZne1CXxvmhwdW7UZw0_oO8JQQC4Vbg-qJAHTnHx" alt="Shirts">
+        <div class="card-body">
+          <h3>Pleated Trousers</h3>
+          <p>Campus Sutra Men's Comfort High Rise Pleated Trousers</p>
+          <a href="#" class="btn">Add Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS0ef_aGFalwodqzWjVFqDjRh8qRvvF5bcdz9pXBRDnenknXRhZEIWoeZweRfPTxkCbgjZ6XTEAL2ROzc_G6Gj0_K7M0-2Ar2OB8b5fgcv7B06I5C4nsPCS4g" alt="Shoes">
+        <div class="card-body">
+          <h3>Men's Wear</h3>
+          <p>Allen Solly Men's Comfort Fit Trousers</p>
+          <a href="#" class="btn">Add Cart </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS4lOZ8UM9_DjGkb2zljKlPT_p1QiYGzjQWoIst7lSZ9BFowuzMVSwUqOU-VSvaodSC1fyFFz9WM1k3v16rnnO5N-DcH-J4TCYD7yFa91FCPpinzWPLdCt1hQ" alt="Accessories">
+        <div class="card-body">
+          <h3>Accessories</h3>
+          <p>Bene Kleed Men's Super Baggy Fit Trouser</p>
+          <a href="#" class="btn">Add Cart </a>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcShdXX_mQHtCrC8NgwcmZxbRZm3EdQi3iTcvqxsdm9BHvEN8RZMu3l8rXVFLhPQnYHAibERDfidndTHWYytCJS0yGtJ3FN2ZdkjFcPys3I" alt="Accessories">
+        <div class="card-body">
+          <h3> Cargo Trouser</h3>
+          <p>FABRIPPLE Men's Loose Fit Cargo Trouser</p>
+          <a href="#" class="btn">Add Cart </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Men's Collection. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

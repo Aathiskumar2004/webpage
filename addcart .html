@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .cart-container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .cart-container h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table th, table td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      background: #f1f1f1;
+    }
+
+    table img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .quantity-input {
+      width: 50px;
+      padding: 5px;
+      text-align: center;
+    }
+
+    .remove-btn {
+      color: red;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .cart-total {
+      text-align: right;
+      margin-top: 1.5rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .checkout-btn {
+      display: block;
+      width: 200px;
+      margin: 2rem auto 0;
+      padding: 12px;
+      background: #222;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+
+    .checkout-btn:hover {
+      background: #444;
+    }
+  </style>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+
+
+   
+  <div class="container container-nav">
+    <div class="site-title">
+      <h1>Alpha Collections</h1>
+      <!-- <p class="subtitle">A blog exploring minimalism in life</p> -->
+    </div>
+    <nav>
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="mens.html">Men's Collection</a></li>
+        <li><a href="/womens.html">Womens collection</a></li>
+        <li><a href="addcart .html">cart</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </div>
+  <!-- / .container -->
+
+
+  <header>
+    <h1>Your Shopping Cart</h1>
+  </header>
+
+  <div class="cart-container">
+    <h2>Items in Cart</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Image</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+          
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Stylish Jacket</td>
+          <td><img src="https://5.imimg.com/data5/SELLER/Default/2022/11/PZ/MJ/ED/41101389/festival-new-collection-heavy-rubby-magic-cotton-full-set-of-kurta-pyjama-with-lowest-prince-indian-gujarat-surat-ethnic-garment-1--500x500.jpeg" alt="Jacket"></td>
+          <td>Rs 1200</td>
+          <td><input type="number" class="quantity-input" value="1" min="1"></td>
+          <td>RS 1200</td>
+          <!-- <td><a href="#" class="remove-btn">Remove</a></td> -->
+        </tr>
+        <tr>
+          <td>Casual Shirt</td>
+          <td><img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=800&q=80" alt="Shirt"></td>
+          <td>Rs 800</td>
+          <td><input type="number" class="quantity-input" value="2" min="1"></td>
+          <td>Rs 800</td>
+          <!-- <td><a href="#" class="remove-btn">Remove</a></td> -->
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-total">
+      Grand Total: Rs 2000
+    </div>
+
+    <a href="#" class="checkout-btn">Proceed to Checkout</a>
+  </div>
+
+</body>
+</html>
